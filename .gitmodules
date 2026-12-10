@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/omuecon/omuecon.r-universe.dev
 	branch = HEAD
+[submodule "omuecon1a"]
+	path = omuecon1a
+	url = https://github.com/omuecon/omuecon1a
